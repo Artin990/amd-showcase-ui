@@ -23,15 +23,15 @@ a {
 /* fonts */
 @font-face {
   font-family: "klavika-light";
-  src: url(/style/fonts/klavika-light.otf);
+  src: url(./fonts/klavika-light.otf);
 }
 @font-face {
   font-family: "klavika-medium";
-  src: url(/style/fonts/klavika-medium.otf);
+  src: url(./fonts/klavika-medium.otf);
 }
 @font-face {
   font-family: "klavika-bold";
-  src: url(/style/fonts/klavika-bold.otf);
+  src: url(./fonts/klavika-bold.otf);
 }
 
 /* Header style */
@@ -270,7 +270,7 @@ header {
 .slider-back {
   width: 100%;
   height: 110vh;
-  background-image: url("/style/img/3734550-hp-ai-rev3-banner.jpg");
+  background-image: url("./img/3734550-hp-ai-rev3-banner.jpg");
   position: relative;
   display: flex;
   align-items: center;
@@ -466,7 +466,7 @@ progress::-webkit-progress-value {
   align-items: center;
   flex-direction: column;
   gap: 50px;
-  background-image: url("/style/img/3437050-homepage-logo-wall-background-enterprise-amd.jpg");
+  background-image: url("./img/3437050-homepage-logo-wall-background-enterprise-amd.jpg");
   width: 100%;
   height: 800px;
 }
@@ -633,7 +633,7 @@ progress::-webkit-progress-value {
 /* text and background under comprehensive slider style  */
 
 .text-developer-section {
-  background-image: url(/style/img/3437050-02-homepage-developer-background-enterprise-amd.jpg);
+  background-image: url(./img/3437050-02-homepage-developer-background-enterprise-amd.jpg);
   width: 100%;
   height: 800px;
   position: relative;

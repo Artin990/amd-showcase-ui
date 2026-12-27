@@ -17,7 +17,7 @@ loginForm.addEventListener("submit", async (e) => {
   ) {
     emailInpEl.value = "";
     passInpEl.value = "";
-    window.location.href = "/products.html";
+    window.location.href = "./products.html";
   } else {
     errMasBox.textContent = "The password or email is incorrect";
   }

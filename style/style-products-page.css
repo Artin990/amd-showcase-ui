@@ -18,15 +18,15 @@ a {
 /* fonts */
 @font-face {
   font-family: "klavika-light";
-  src: url(/style/fonts/klavika-light.otf);
+  src: url(./fonts/klavika-light.otf);
 }
 @font-face {
   font-family: "klavika-medium";
-  src: url(/style/fonts/klavika-medium.otf);
+  src: url(./fonts/klavika-medium.otf);
 }
 @font-face {
   font-family: "klavika-bold";
-  src: url(/style/fonts/klavika-light.otf);
+  src: url(./fonts/klavika-light.otf);
 }
 
 /* header style  */
