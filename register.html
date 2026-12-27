@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style-register-page .css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <link rel="icon" href="style/img/amd-header-logo.svg" />
+  <body>
+    <!-- register box  -->
+    <section class="register-box">
+      <img src="style/img/amd-header-logo.svg" alt="" />
+      <h2>Register</h2>
+      <!-- form in register  -->
+      <form class="register-form">
+        <div class="name-input-and-label">
+          <label for="name-inp">Full Name</label>
+          <input required type="text" class="name-inp" />
+        </div>
+        <div class="email-input-and-label">
+          <label for="email-inp">E-mail Address </label>
+          <input required type="email" class="email-inp" />
+        </div>
+        <div class="password-input-and-label">
+          <label for="password-inp">Password </label>
+          <input required type="password" class="password-inp" />
+          <i class="bx bx-low-vision show-icon hide-icon"></i>
+          <i class="bx bx-show-alt show-icon"></i>
+        </div>
+        <!-- Conditions -->
+        <div class="generator-and-conditions">
+          <div class="conditions">
+            <p class="condition">Use the letters a-z</p>
+            <p class="condition">Use the letters A-Z</p>
+            <p class="condition">Use at least 6 characters</p>
+            <p class="condition">Use numbers 0-9</p>
+          </div>
+          <button class="generator">Generat password</button>
+        </div>
+        <button class="submit-btn" type="submit">register</button>
+      </form>
+      <div class="or-items">
+        <hr />
+        <h4>OR</h4>
+        <hr />
+      </div>
+      <!-- btn login  -->
+      <p>i have an account</p>
+      <a class="login-btn" href="/login.html">LogIn</a>
+      <!-- other links -->
+      <div class="other-links">
+        <a href="">Help</a>
+        <a href="">Trems Of Use</a>
+        <a href="">Privacy</a>
+      </div>
+    </section>
+    <!-- after register -->
+    <section class="success-register hide-item">
+      <h3>Your registration was successful</h3>
+      <a class="login-btn" href="/login.html">LogIn</a>
+    </section>
+    <script src="/js/register-javaScript.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style-login-page.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <link rel="icon" href="style/img/amd-header-logo.svg" />
+  <body>
+    <!-- login box  -->
+    <section class="login-box">
+      <img src="style/img/amd-header-logo.svg" alt="" />
+      <h2>Sign-In</h2>
+      <!-- form in login  -->
+      <form class="inp-sign-in">
+        <div class="email-inpt-and-label">
+          <label for="email-inp">E-mail Address </label>
+          <input required type="email" class="email-inp" />
+        </div>
+        <div class="password-inpt-and-label">
+          <label for="password-inp">Password </label>
+          <input required type="password" class="password-inp" />
+          <i class="bx bx-low-vision show-icon hide-icon"></i>
+          <i class="bx bx-show-alt show-icon"></i>
+        </div>
+        <button type="submit">sign in</button>
+        <p class="err-message">
+        </p>
+      </form>
+      <div class="or-items">
+        <hr />
+        <h4>OR</h4>
+        <hr />
+      </div>
+      <!-- btn create account  -->
+      <a class="create-btn" href="/register.html">Create Account</a>
+      <a class="forgot-pass" href="">Forgot / Reset Password?</a>
+      <!-- other links -->
+      <div class="other-links">
+        <a href="">Help</a>
+        <a href="">Trems Of Use</a>
+        <a href="">Privacy</a>
+      </div>
+    </section>
+    <script src="/js/login-javaScript.js"></script>
+  </body>
+</html>
